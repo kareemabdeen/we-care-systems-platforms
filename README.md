@@ -1,159 +1,129 @@
-# We Care Mobile Application
+<div align="center">
 
-![Project Status](https://img.shields.io/badge/Status-In%20Development-orange)
-![Flutter Version](https://img.shields.io/badge/Flutter-%5E3.6.0-blue)
-![Dart Version](https://img.shields.io/badge/Dart-%5E3.0.0-blue)
-![License](https://img.shields.io/badge/License-Proprietary-red)
+# 🩺 We Care: Personal Health Record
 
-**We Care** is a comprehensive **Personal Health Record (PHR) and Medical Management System** built with Flutter. It empowers users to take control of their health data by providing a centralized, secure, and intelligent platform for tracking medical history, chronic diseases, prescriptions, and biometrics.
+**One place for a patient's entire medical history: records, lab results, medications, biometrics, and online doctor consultations.**
 
----
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
+![Platforms](https://img.shields.io/badge/Android%20%7C%20iOS-3DDC84?style=flat)
+![Bloc](https://img.shields.io/badge/Bloc%20%2F%20Cubit-5C6BC0?style=flat)
+![Languages](https://img.shields.io/badge/Arabic%20(RTL)%20%7C%20English-informational?style=flat)
+![Modules](https://img.shields.io/badge/38%20medical%20modules-E91E63?style=flat)
 
-## 📸 Screenshots (WIP)
+</div>
 
-| Create Account | Login | Contact Support | Home Screen |
-|:---:|:---:|:---:|:---:|
-| ![Reset Password](assets/screenshots/WhatsApp%20Image%202026-01-11%20at%2010.48.44%20PM.jpeg) | ![Popup](assets/screenshots/WhatsApp%20Image%202026-01-11%20at%2010.49.11%20PM.jpeg) | ![Biometrics](assets/screenshots/WhatsApp%20Image%202026-01-11%20at%2010.49.30%20PM.jpeg) | ![Screen 1](assets/screenshots/WhatsApp%20Image%202026-01-11%20at%2010.50.20%20PM.jpeg) |
-| **Home Screen** | **Medical Analaysis** | **Laboratory Tests** | **Dental Module** |
-| ![Screen 2](assets/screenshots/WhatsApp%20Image%202026-01-11%20at%2010.50.20%20PM%20(1).jpeg) | ![Screen 3](assets/screenshots/WhatsApp%20Image%202026-01-11%20at%2010.52.52%20PM.jpeg) | ![Screen 4](assets/screenshots/WhatsApp%20Image%202026-01-11%20at%2010.54.16%20PM.jpeg) | ![Screen 5](assets/screenshots/WhatsApp%20Image%202026-01-11%20at%2010.54.42%20PM.jpeg) |
-| **Biometrics tracking** | **Features** | **Navigation** | **Settings** |
-| ![Screen 6](assets/screenshots/WhatsApp%20Image%202026-01-11%20at%2010.59.04%20PM.jpeg) | | | |
-
-*(Note: Screenshots will be updated as UI polishing is finalized.)*
+> This repository is a **visual showcase only**. We Care is a private, commercial product, so the source code is not public.
 
 ---
 
-## 🎯 Business Context & Use Case
+## 📱 About the app
 
-In the modern healthcare landscape, patient data is often fragmented across various hospitals, clinics, and paper records. This fragmentation leads to:
-*   **Medical Errors**: Due to drug interactions or unknown allergies.
-*   **Inefficient Care**: Doctors lacking a complete patient history.
-*   **Data Loss**: Physical records getting lost or damaged.
+Patient data is usually scattered across hospitals, clinics and paper records. That leads to medical errors (unknown allergies, drug interactions), incomplete histories in front of doctors, and lost records.
 
-### The Solution
-**We Care** bridges this gap by acting as a **digital health passport**.
-*   **Target Users**: Individual patients, caregivers managing family health, and patients with chronic conditions.
-*   **Value Proposition**:
-    *   **Centralized Health Data**: Access x-rays, prescriptions, and lab tests instantly.
-    *   **Intelligent Safety**: Automated checks for medication compatibility.
-    *   **Emergency Readiness**: Critical info (allergies, blood type) available at a glance.
+**We Care works as a digital health passport.** Patients, and family members caring for them, keep every part of their medical life in one secure app, and can share it with a doctor in a consultation.
+
+| Who | What they get |
+|---|---|
+| **Patients** | A complete, organized medical file they control |
+| **Chronic patients** | Medication reminders, biometric tracking and trend charts |
+| **Caregivers** | Delegated access to manage a family member's records |
+| **Doctors** | The patient's full file during an online consultation |
 
 ---
 
-## ✨ Key Features
+## ✨ Screens
 
-### 🩺 Comprehensive Digital Health Record
-*   **Personal Profile**: Manage essential info, biometrics, and user types.
-*   **Medical History**: Track **Surgeries**, **Chronic Diseases**, **Medical Illnesses**, and **Genetic Diseases**.
-*   **Diagnostics**: storage for **X-Rays**, **Test Laboratory** results, and **Eye** exams.
-
-### 💊 Medication Management
-*   **Prescriptions & Medicines**: Digital repository for all current and past medications.
-*   **Medication Compatibility**: **(Advanced)** Intelligent analysis to check for potential interactions between stored medicines.
-*   **Supplements & Nutrition**: Track intake and dietary requirements.
-
-### 🛡️ Safety & monitoring
-*   **Allergy Management**: specialized module for logging drug and food allergies.
-*   **Vaccine Tracker**: Record immunization history.
-*   **Biometrics & Physical Activity**: Monitor vital signs and daily activity levels.
-
-### ⚙️ Core Utilities
-*   **Secure Authentication**: Login, Sign Up, OTP Verification, and Password Management.
-*   **Localization**: First-class support for **Arabic** (RTL) and English.
-*   **Emergency & Support**: Rapid access to emergency complaints and customer support.
+<table>
+  <tr>
+    <td align="center"><img src="assets/screenshots/WhatsApp%20Image%202026-01-11%20at%2010.48.44%20PM.jpeg" width="230" /><br /><b>Create account</b></td>
+    <td align="center"><img src="assets/screenshots/WhatsApp%20Image%202026-01-11%20at%2010.49.11%20PM.jpeg" width="230" /><br /><b>Login</b></td>
+    <td align="center"><img src="assets/screenshots/WhatsApp%20Image%202026-01-11%20at%2010.50.20%20PM.jpeg" width="230" /><br /><b>Health dashboard</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/screenshots/WhatsApp%20Image%202026-01-11%20at%2010.50.20%20PM%20(1).jpeg" width="230" /><br /><b>Medical modules</b></td>
+    <td align="center"><img src="assets/screenshots/WhatsApp%20Image%202026-01-11%20at%2010.54.16%20PM.jpeg" width="230" /><br /><b>Lab test results</b></td>
+    <td align="center"><img src="assets/screenshots/WhatsApp%20Image%202026-01-11%20at%2010.52.52%20PM.jpeg" width="230" /><br /><b>Result details & trend</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/screenshots/WhatsApp%20Image%202026-01-11%20at%2010.54.42%20PM.jpeg" width="230" /><br /><b>Interactive dental chart</b></td>
+    <td align="center"><img src="assets/screenshots/WhatsApp%20Image%202026-01-11%20at%2010.59.04%20PM.jpeg" width="230" /><br /><b>Biometrics tracking</b></td>
+    <td align="center"><img src="assets/screenshots/WhatsApp%20Image%202026-01-11%20at%2010.49.30%20PM.jpeg" width="230" /><br /><b>Support chat</b></td>
+  </tr>
+</table>
 
 ---
 
-## 🏗️ System Architecture
+## 🧩 Key features
 
-The project follows a **Feature-First, Clean Architecture** approach to ensure scalability, testability, and separation of concerns.
+**🗂️ Complete medical record (38 modules)**
+- Medical history: surgeries, chronic diseases, illnesses, genetic diseases, risky behaviors
+- Diagnostics: lab tests, X-rays, eye exams, interactive dental chart
+- Allergies, vaccines, essential info and emergency complaints
+- Downloadable medical report as a PDF
 
-### High-Level Layers
+**💊 Medications**
+- Prescriptions and medicine history
+- Medication compatibility checks between stored medicines
+- Medicine alarms and local reminders
+- Supplements and nutrition tracking
 
-1.  **Presentation Layer (UI)**
-    *   Built with **Flutter Widgets** and **ScreenUtil** for pixel-perfect responsiveness.
-    *   **State Management**: Uses **Bloc / Cubit** pattern for predictable state transitions.
-    *   **Localization**: Integrated via `flutter_intl`.
+**📈 Monitoring**
+- Biometrics (blood sugar, pressure and more) with trend charts
+- Lab results compared against normal ranges, with out-of-range warnings
+- Physical activity and quality-of-life tracking
 
-2.  **Domain Layer (Business Logic)**
-    *   Contains pure Dart models and entities.
-    *   Defines abstract repositories and use cases.
+**👨‍⚕️ Online doctor**
+- Book consultations, scheduled bookings and waiting list
+- Video consultations, with the patient's medical file open during the call
+- Real-time doctor-patient chat
+- Close family members can join a consultation
 
-3.  **Data Layer (Infrastructure)**
-    *   **Networking**: **Dio** with **Retrofit** for type-safe API calls.
-    *   **Local Storage**: **Hive** for fast offline data and **Flutter Secure Storage** for sensitive tokens.
-    *   **Mocking/Testing**: Interfaces prepared for unit and integration testing.
+**👪 Care access**
+- Delegate access to family members to view or manage a patient's records
+- Fine-grained permissions per medical module
 
-### Data Flow
-`UI Event` ➡️ `Cubit/Bloc` ➡️ `UseCase/Repository` ➡️ `RemoteDataSource (API)` OR `LocalDataSource (DB)` ➡️ `UI Update`
-
----
-
-## 🛠️ Technical Stack
-
-### Frontend & Core
-*   **Framework**: Flutter (Dart)
-*   **State Management**: `flutter_bloc`, `equatable`
-*   **Dependency Injection**: `get_it` (Service Locator pattern)
-*   **Navigation**: Named routes with arguments.
-
-### Networking & Data
-*   **API Client**: `dio` + `pretty_dio_logger` (Interceptors, logging, error handling)
-*   **Code Gen**: `retrofit`, `json_serializable`, `freezed`
-*   **Local DB**: `hive` (NoSQL), `shared_preferences`
-
-### UI & UX
-*   **Responsive Design**: `flutter_screenutil`
-*   **Animations**: `lottie`, `confetti`
-*   **Components**: `skeletonizer` (Loading), `carousel_slider`, `fl_chart` (Health graphs), `accordion`.
-
-### Advanced Capabilities
-*   **Media**: `camera`, `image_picker`, `audioplayers` (Audio notes).
-*   **AI/ML**: `google_mlkit_text_recognition` (OCR for reports), `speech_to_text`.
-*   **Background Tasks**: `alarm`, `flutter_local_notifications`.
+**⚙️ Platform**
+- Arabic-first with full RTL, plus English
+- OCR for reports and speech-to-text input
+- Push notifications with Firebase Cloud Messaging
 
 ---
 
-## 📂 Application Structure
+## 🛠️ Tech stack
 
-```bash
-we_care_mobile/
-├── android/ & ios/         # Native platform configurations (Flavors setup)
-├── assets/                 # Images, SVGs, Fonts (Cairo), Sounds
-├── lib/
-│   ├── core/               # Shared logic across the app
-│   │   ├── di/             # Dependency Injection setup
-│   │   ├── global/         # Shared widgets, themes, helpers
-│   │   ├── networking/     # API constants, Dio client, Interceptors
-│   │   └── routing/        # AppRouter and Route definitions
-│   ├── features/           # Feature-based modules (Self-contained)
-│   │   ├── allergy/
-│   │   ├── medicine/
-│   │   ├── login/
-│   │   ├── home_tab/
-│   │   └── ... (30+ modules)
-│   ├── main_development.dart # Dev entry point
-│   ├── main_production.dart  # Prod entry point
-│   └── we_care_app.dart    # Root widget
-└── pubspec.yaml            # Dependencies
-```
+| Area | Tools |
+|---|---|
+| Framework | Flutter, Dart |
+| State management | Bloc / Cubit |
+| Dependency injection | get_it |
+| Networking | Dio + Retrofit, json_serializable, freezed |
+| Real-time | SignalR |
+| Local storage | Hive, Shared Preferences, Flutter Secure Storage |
+| Charts & UI | fl_chart, flutter_screenutil, skeletonizer, lottie |
+| Device & AI | Google ML Kit text recognition (OCR), speech_to_text, camera |
+| Notifications | Firebase Cloud Messaging, flutter_local_notifications, alarm |
+| Documents | pdf (medical report export) |
+| Build | Development & production flavors |
 
-### Scalability Considerations
-*   **Modular Features**: Each feature inside `lib/features` is independent, making it easy for squads to work in parallel.
-*   **Flavors**: configured for `dev` and `prod` environments to separate API endpoints and configurations.
+**Architecture:** feature-first modules, each with its own Cubits, repositories and Retrofit services:
+`View` → `Cubit` → `Repository` → `Retrofit service` → `REST API`
 
 ---
 
-## 🔒 Security & Data Handling
+## 🔒 Security
 
-*   **Secure Storage**: Sensitive data (Auth Tokens, PII) is stored using `flutter_secure_storage` (Keychain on iOS, Keystore on Android).
-*   **Environment Variables**: Uses `flutter_dotenv` to keep API keys and base URLs out of the source code.
-*   **Type Safety**: Strict JSON parsing ensures the app doesn't crash on malformed API responses.
+- Auth tokens kept in the iOS Keychain / Android Keystore via Flutter Secure Storage
+- Per-module permission checks for delegated care access
+- Configuration kept out of source with environment files
 
 ---
 
-## 🔮 Future Enhancements
+## 👨‍💻 My role
 
-*   **Telemedicine Integation**: Video calls with doctors using the `camera` and WebRTC.
-*   **AI Health Insights**: Deeper analysis of lab reports using LLMs.
-*   **Wearable Sync**: Direct integration with Apple Health / Google Fit.
+Flutter developer on We Care: building the patient app's medical modules, online doctor consultations, real-time chat, care access and Arabic RTL UI.
+
+**Kareem Abdeen**, Flutter Developer
+[GitHub](https://github.com/kareemabdeen) · [LinkedIn](https://www.linkedin.com/in/kareem-abdeen-06a4bb203/)
+
+<sub>© We Care. All rights reserved. Screenshots are shared with the company's permission.</sub>
